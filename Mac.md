@@ -30,6 +30,7 @@
 > brew cask로 설치한 응용프로그램은 기본적으로 Application 폴더에 설치됨
 
 > 주요 명령어
+> * brew cask install [패키지명]
 > * brew cask list
 > * brew cask upgrade
 
