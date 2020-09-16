@@ -1,5 +1,4 @@
 > [Mac](Mac)
->> dd
 ---
 > AI
->> AM, LM
+>> [AM & LM](AM & LM)
