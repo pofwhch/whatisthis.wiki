@@ -1,4 +1,4 @@
 > [Mac](Mac)
 ---
 > AI
->> [AM & LM](AM&LM)
+>> [AM & LM](https://kaen2891.tistory.com/35)
