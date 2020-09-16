@@ -1,4 +1,4 @@
-> [Mac](https://github.com/pofwhch/whatisthis/wiki/Mac)
+> [Mac](Mac)
 >> dd
 ---
 > AI
