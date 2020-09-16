@@ -1,4 +1,4 @@
 > [Mac](Mac)
 ---
 > AI
->> [AM & LM](AM & LM)
+>> [AM & LM](AM LM)
