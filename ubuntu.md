@@ -9,3 +9,10 @@ update-alternatives
 > 실행파일을 등록하는 명령어 : update-alternatives --install [symbolic link path] python [real path] number
 
 참고 : [https://codechacha.com/ko/change-python-version/](https://codechacha.com/ko/change-python-version/)
+
+***
+
+## 명령어
+
+uname  
+> 시스템의 정보를 확인하는 명령어
