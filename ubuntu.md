@@ -16,3 +16,11 @@ update-alternatives
 
 uname  
 > 시스템의 정보를 확인하는 명령어
+
+
+***
+
+## vi editor
+
+방향키 누를 시 안먹히거나 영어 문자가 입력되는 경우
+> .exrc 파일 활용하는 방법 : [https://dololak.tistory.com/573](https://dololak.tistory.com/573)
