@@ -6,3 +6,5 @@
 * [AM & LM](https://kaen2891.tistory.com/35)
 ---
 > [Ubuntu](ubuntu)
+---
+> [Python](Python)
