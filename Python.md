@@ -3,7 +3,19 @@
 
 ***
 
-## python Version 관리하기
+## Version 관리하기
+**alias 설정**
+* bash 사용하는 경우
+```
+$ echo "alias python=/usr/local/bin/python3" >> ~/.bash_profile
+$ echo "alias pip=/usr/local/bin/pip3" >> ~/.bash_profile
+```
+
+* zsh 사용하는 경우
+```
+$ echo "alias python=/usr/local/bin/python3" >> ~/.zshrc
+$ echo "alias pip=/usr/local/bin/pip3" >> ~/.zshrc
+```
 
 **pyenv로 관리하기** 
 * Global 및 Local 단위로 관리 가능  
@@ -12,6 +24,7 @@
 * 참고  
   * https://blog.flynnpark.dev/7  
   * https://jeonghwan-kim.github.io/2016/08/11/pyenv.html
+  * https://www.daleseo.com/python-pyenv/  
 
 
 
