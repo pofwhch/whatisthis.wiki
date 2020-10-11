@@ -1,5 +1,5 @@
 ***
-# system 정보 확인하기
+# system 관리
 ### full system 정보를 확인하려면
 > type `system_profiler` on command line
 ### 특정 system 정보를 확인하려면
