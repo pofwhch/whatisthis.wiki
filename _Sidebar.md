@@ -1,8 +1,11 @@
-> [Mac](Mac)
+> [Mac](Mac)  
+* [System 관리](https://github.com/pofwhch/whatisthis/wiki/Mac#system-%EA%B4%80%EB%A6%AC)
+* [Port 관리](https://github.com/pofwhch/whatisthis/wiki/Mac#port-%EA%B4%80%EB%A6%AC)
 ---
 > [AI](AI)
 * [AI 개념](https://github.com/pofwhch/whatisthis/wiki/AI#ai-%EA%B0%9C%EB%85%90)  
 * [AI 발전단계](https://github.com/pofwhch/whatisthis/wiki/AI#ai%EC%9D%98-%EB%B0%9C%EC%A0%84%EB%8B%A8%EA%B3%84)  
+* [AI 요소기술](https://github.com/pofwhch/whatisthis/wiki/AI#ai%EC%9A%94%EC%86%8C-%EA%B8%B0%EC%88%A0)  
 * [AM & LM](https://kaen2891.tistory.com/35)
 ---
 > [Ubuntu](ubuntu)
