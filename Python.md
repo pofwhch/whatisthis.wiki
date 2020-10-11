@@ -1,6 +1,19 @@
 파이썬 패키지에 대한 정보와 설치 파일에 대한 링크나 도움말이 필요할 때
 > PyPI([http://pypi.python.org](http://pypi.python.org))를 참고
 
+***
+
+## python Version 관리하기
+
+**pyenv로 관리하기** 
+* Global 및 Local 단위로 관리 가능  
+* pyenv로 설치한 version에 대해서만 관리 가능  
+  * pyenv 설치 전에 설치된 python version을 관리하기 위해서는 pyenv로 재설치 필요  
+* 참고  
+  * https://blog.flynnpark.dev/7  
+  * https://jeonghwan-kim.github.io/2016/08/11/pyenv.html
+
+
 
 ***
 
