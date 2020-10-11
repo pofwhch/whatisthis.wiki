@@ -1,6 +1,7 @@
 > [Mac](Mac)  
 * [System 관리](https://github.com/pofwhch/whatisthis/wiki/Mac#system-%EA%B4%80%EB%A6%AC)
-* [Port 관리](https://github.com/pofwhch/whatisthis/wiki/Mac#port-%EA%B4%80%EB%A6%AC)
+* [Port 관리](https://github.com/pofwhch/whatisthis/wiki/Mac#port-%EA%B4%80%EB%A6%AC)  
+* [Homebrew](https://github.com/pofwhch/whatisthis/wiki/Mac#system-%EA%B4%80%EB%A6%AC)  
 ---
 > [AI](AI)
 * [AI 개념](https://github.com/pofwhch/whatisthis/wiki/AI#ai-%EA%B0%9C%EB%85%90)  
