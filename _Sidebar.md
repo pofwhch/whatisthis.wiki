@@ -9,7 +9,9 @@
 * [AI 요소기술](https://github.com/pofwhch/whatisthis/wiki/AI#ai%EC%9A%94%EC%86%8C-%EA%B8%B0%EC%88%A0)  
 * [AM & LM](https://kaen2891.tistory.com/35)
 ---
-> [Ubuntu](ubuntu)
+> [Ubuntu](ubuntu)  
+* [Python 버전 관리](https://github.com/pofwhch/whatisthis/wiki/ubuntu#python-%EB%B2%84%EC%A0%84%EC%9D%84-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+
 ---
 > [Python](Python)
 * [Version 관리](https://github.com/pofwhch/whatisthis/wiki/Python#version-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)  
