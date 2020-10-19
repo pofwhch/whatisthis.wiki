@@ -1,6 +1,6 @@
 # 오디오/비디오 인코딩 방식
 * CBR (Constant Bit Rate) : 고정비트율  
-* VBR (Variable Bit Rate) : 가변비프율  
+* VBR (Variable Bit Rate) : 가변비트율  
 * ABR (Available Bit Rate) : 가용비트율
 * 참고 사이트
   * https://blog.kollus.com/?p=116  
