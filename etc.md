@@ -11,3 +11,5 @@
 # 영상화질에 주요한 영향을 미치는 2가지 요소
 * 프레임 레이트 (Frame Rate)
 * 비트 레이트(Bit Rate)
+* 참고 사이트
+  * https://bwessay.tistory.com/200  
