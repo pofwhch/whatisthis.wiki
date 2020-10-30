@@ -18,3 +18,5 @@
 > [Python](Python)
 * [Version 관리](https://github.com/pofwhch/whatisthis/wiki/Python#version-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)  
 * [anaconda 설치](https://github.com/pofwhch/whatisthis/wiki/Python#%EC%95%84%EB%82%98%EC%BD%98%EB%8B%A4-%EC%84%A4%EC%B9%98)  
+---
+> [Git](Git)
