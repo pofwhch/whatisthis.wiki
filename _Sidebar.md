@@ -20,6 +20,6 @@
 * [anaconda 설치](https://github.com/pofwhch/whatisthis/wiki/Python#%EC%95%84%EB%82%98%EC%BD%98%EB%8B%A4-%EC%84%A4%EC%B9%98)  
 ---
 > [Node.js](Node.js)
-* [pkg로 express 실행](https://github.com/pofwhch/whatisthis/wiki/Node.js/pkg를 이용한 express standalone 실행 파일 만들기)  
+* [pkg로 express 실행](https://github.com/pofwhch/whatisthis/wiki/Node.js#pkg%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-express-standalone-%EC%8B%A4%ED%96%89-%ED%8C%8C%EC%9D%BC-%EB%A7%8C%EB%93%A4%EA%B8%B0)  
 ---
 > [Git](Git)
