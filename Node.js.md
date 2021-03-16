@@ -79,3 +79,9 @@ found 0 vulnerabilities
     "app": "./bin/www"
   }
 ```
+6. Jade 템플릿 사용시에는 view Directory를 binary 파일에 넣을 수 있도록 직접 지정 필요
+```
+  "pkg": {
+    "assets": "views/**/*"
+  }
+```
