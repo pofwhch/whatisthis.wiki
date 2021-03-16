@@ -45,4 +45,17 @@ $ npx express .
    run the app:
      $ DEBUG=pkgtest:* npm start
 ```
-3. 
+3. pkg 설치
+```
+$ npm install --save-dev pkg
+npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+npm notice created a lockfile as package-lock.json. You should commit this file.
++ pkg@4.4.9
+added 125 packages from 155 contributors and audited 125 packages in 3.693s
+
+8 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
