@@ -9,6 +9,10 @@ Node.js에 대한 이것 저것 정리하기
 1. express.js generator 설치  
 ```
 $ npm install -g express-generator
+npm WARN deprecated mkdirp@0.5.1: Legacy versions of mkdirp are no longer supported. Please update to mkdirp 1.x. (Note that the API surface has changed to use Promises in 1.x.)
+/usr/local/bin/express -> /usr/local/lib/node_modules/express-generator/bin/express-cli.js
++ express-generator@4.16.1
+added 10 packages from 13 contributors in 0.715s
 ```  
 2. 기본 express App 생성  
 ```
