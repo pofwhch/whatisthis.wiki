@@ -66,3 +66,16 @@ added 125 packages from 155 contributors and audited 125 packages in 3.693s
 
 found 0 vulnerabilities
 ```
+4. pkg 명령어 사용을 위한 package.json 스크립트 추가  
+```
+  "scripts": {
+    "build": "pkg ."
+  }
+```
+5. pkg가 binary를 생성하기 위한 package.json 엔트리 포인터 지정
+> 엔트리 포인터 : express application의 실행하는 파일, 즉 시작 파일
+```
+  "bin": {
+    "app": "./bin/www"
+  }
+```
