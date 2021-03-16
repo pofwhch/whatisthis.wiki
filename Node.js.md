@@ -49,8 +49,11 @@ $ npx express .
      $ DEBUG=pkgtest:* npm start
 ```
 3. pkg 설치  
-`$ npm install --save-dev pkg` 또는 `$ npm install -D pkg`
-
+```
+$ npm install --save-dev pkg
+또는 
+$ npm install -D pkg
+```
 ```
 npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
 npm WARN deprecated har-validator@5.1.5: this library is no longer supported
