@@ -9,6 +9,8 @@ Node.js에 대한 이것 저것 정리하기
 1. express.js generator 설치  
 ```
 $ npm install -g express-generator
+```
+```
 npm WARN deprecated mkdirp@0.5.1: Legacy versions of mkdirp are no longer supported. Please update to mkdirp 1.x. (Note that the API surface has changed to use Promises in 1.x.)
 /usr/local/bin/express -> /usr/local/lib/node_modules/express-generator/bin/express-cli.js
 + express-generator@4.16.1
@@ -46,8 +48,9 @@ $ npx express .
      $ DEBUG=pkgtest:* npm start
 ```
 3. pkg 설치
+`$ npm install --save-dev pkg` 또는 `$ npm install -D pkg`
+
 ```
-$ npm install --save-dev pkg
 npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
 npm WARN deprecated har-validator@5.1.5: this library is no longer supported
 npm notice created a lockfile as package-lock.json. You should commit this file.
