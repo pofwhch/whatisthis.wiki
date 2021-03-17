@@ -85,3 +85,35 @@ found 0 vulnerabilities
     "assets": "views/**/*"
   }
 ```
+
+## pkg를 이용한 express website 실행 파일 만들기 2
+
+**초기 셋팅**
+
+1. 프로젝트 디렉토리 생성
+2. 초기 설치
+```
+$ npm init -y
+$ npm install --save express
+$ npm install ejs --save
+$ npm install body-parser --save
+$ npm install request --save
+$ npm install --save-dev pkg
+```
+3. pkg 관련 셋팅
+```
+  "scripts": {
+    "start": "node server.js",
+    "build": "pkg ."
+  },
+  "pkg": {
+    "assets": [
+      "node_modules/**/*",
+      "views/**/*",
+      "public/**/*"
+    ]
+  },
+  "bin": {
+    "app": "server.js"
+  }
+```
