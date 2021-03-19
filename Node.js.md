@@ -98,6 +98,7 @@ $ npm install --save express
 $ npm install ejs --save
 $ npm install body-parser --save
 $ npm install request --save
+$ npm install --save open
 $ npm install --save-dev pkg
 ```
 3. pkg 관련 셋팅
