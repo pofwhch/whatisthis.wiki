@@ -104,7 +104,7 @@ $ npm install --save-dev pkg
 ```
   "scripts": {
     "start": "node server.js",
-    "build": "pkg ."
+    "build": "pkg . --out-path exec"
   },
   "pkg": {
     "assets": [
