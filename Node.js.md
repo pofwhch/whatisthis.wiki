@@ -94,12 +94,14 @@ found 0 vulnerabilities
 2. 초기 설치
 ```
 $ npm init -y
-$ npm install --save express
-$ npm install ejs --save
-$ npm install body-parser --save
-$ npm install request --save
-$ npm install --save open
-$ npm install --save-dev pkg
+
+$ npm install express
+$ npm install ejs
+$ npm install body-parser
+$ npm install request
+$ npm install open
+
+$ npm install --save-dev pkg  또는  npm install -D pkg
 ```
 3. pkg 관련 셋팅
 ```
