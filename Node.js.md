@@ -101,7 +101,9 @@ $ npm install body-parser
 $ npm install request
 $ npm install open
 
-$ npm install --save-dev pkg  또는  npm install -D pkg
+$ npm install --save-dev pkg
+또는  
+$ npm install -D pkg
 ```
 3. pkg 관련 셋팅
 ```
