@@ -100,6 +100,7 @@ $ npm install ejs
 $ npm install body-parser
 $ npm install request
 $ npm install open
+# npm install axios
 
 $ npm install --save-dev pkg
 또는  
